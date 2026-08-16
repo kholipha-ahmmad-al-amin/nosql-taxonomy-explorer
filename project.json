@@ -1,0 +1,17 @@
+{
+  "number": 439,
+  "name": "nosql-taxonomy-explorer",
+  "title": "NoSQL Taxonomy Explorer",
+  "niche": "document taxonomy aggregation",
+  "target_user": "content teams",
+  "primary_skill": "MongoDB modeling",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for document taxonomy aggregation.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain nosql-taxonomy addresses document taxonomy aggregation; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 44,
+  "workflow_index": 9
+}
